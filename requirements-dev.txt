@@ -1,0 +1,21 @@
+-r requirements.txt
+
+# Data processing
+numpy
+pyspark
+
+# Machine learning and evaluation
+scikit-learn
+
+# Natural language processing
+sentence-transformers
+transformers
+torch
+
+# Visualization
+matplotlib
+seaborn
+
+# Notebook environment
+jupyter
+ipykernel
